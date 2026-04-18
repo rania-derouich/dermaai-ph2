@@ -1,0 +1,43 @@
+# ── Outputs & generated files ─────────────────────────────────────────────────
+/content/
+outputs/
+augmented/
+*.pkl
+*.png
+*.jpg
+*.bmp
+
+# ── Kaggle / dataset cache ────────────────────────────────────────────────────
+.kaggle/
+kaggle.json
+~/.cache/kagglehub/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+.venv/
+venv/
+env/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo

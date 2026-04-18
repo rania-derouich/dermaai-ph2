@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work in your research, please cite it as below."
+type: software
+title: "DermaAI: Hybrid CNN Feature Extraction + Random Forest for Skin Lesion Classification"
+authors:
+  - family-names: "Derouich"
+    given-names: "Rania"
+    affiliation: "ENSI – University of Manouba, Tunisia"
+repository-code: "https://github.com/YOUR_USERNAME/dermaai-ph2"
+url: "https://github.com/YOUR_USERNAME/dermaai-ph2"
+abstract: >
+  DermaAI is a hybrid machine learning pipeline for dermoscopic image
+  classification on the PH2 dataset (200 images, 3 classes). It combines
+  dual frozen CNN backbones (MobileNetV2 + VGG16) for feature extraction
+  with a Random Forest classifier, achieving 87.5% test accuracy and
+  0.956 melanoma recall.
+keywords:
+  - dermoscopy
+  - skin lesion classification
+  - melanoma detection
+  - transfer learning
+  - random forest
+  - SMOTE
+  - medical imaging
+  - deep learning
+license: MIT
+date-released: "2025"
